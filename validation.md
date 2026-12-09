@@ -1,0 +1,3 @@
+# Validation notes
+
+Build checks: 10 unit tests passed (single/double absences, no feasible panel, no disruption, overlapping/adjacent events, missing availability, timezone validation and local model fallback). Browser smoke checks exercised the initial panel recommendation, conflict escalation, human-review gate and text download, plus a mobile-width overflow check. The environment blocks direct Chromium localhost navigation, so browser assets were inlined for testing with a test-only bridge to the actual local HTTP API; direct HTTP requests succeeded. The screenshot was captured during that browser test. Live Ollama inference was not run; missing configuration and connection failure were tested. No external calendar or applicant system was connected.
