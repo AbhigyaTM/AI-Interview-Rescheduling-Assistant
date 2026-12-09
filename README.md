@@ -66,7 +66,7 @@ Busy intervals must exclude the original interview itself. Times must include an
 python3 -m unittest discover -s tests -v
 ```
 
-CI is configured for Python 3.10 and 3.12. See [validation notes](docs/validation.md) for the checks performed when building this prototype.
+CI is configured for Python 3.10 and 3.12. See [validation notes](validation.md) for the checks performed when building this prototype.
 
 ## Limitations and next steps
 
