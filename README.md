@@ -2,7 +2,7 @@
 
 A recruiting operations prototype that recovers interview panels after scheduling disruptions while protecting the candidate's original interview slot. It combines a deterministic constraint engine with optional local AI-assisted candidate communication. No live calendar or applicant data is used.
 
-![Dashboard preview](docs/dashboard.png)
+![Dashboard preview](dashboard.png)
 
 ## Run locally
 
